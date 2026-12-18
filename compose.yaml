@@ -1,0 +1,62 @@
+name: smartwms
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: smartwms
+      MYSQL_USER: smartwms
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?required}
+      MYSQL_PASSWORD: ${DB_PASSWORD:?required}
+    volumes:
+      - storage:/var/lib/mysql
+      - ./smartwms-server/src/main/resources/db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./smartwms-server/src/main/resources/db/data.sql:/docker-entrypoint-initdb.d/02-demo.sql:ro
+      - ./smartwms-server/src/main/resources/db/store.sql:/docker-entrypoint-initdb.d/03-store.sql:ro
+    healthcheck:
+      test: ["CMD","mysqladmin","ping","-h","127.0.0.1"]
+      interval: 5s
+      retries: 25
+      timeout: 4s
+  redis:
+    image: redis:7-alpine
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:?required}
+    command: ["sh","-c","exec redis-server --requirepass \"$$REDIS_PASSWORD\""]
+    healthcheck:
+      test: ["CMD-SHELL","REDISCLI_AUTH=$$REDIS_PASSWORD redis-cli ping | grep PONG"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  api:
+    build: ./smartwms-server
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      BIND: 0.0.0.0
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_PASSWORD: ${DB_PASSWORD:?required}
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+      REDIS_PASSWORD: ${REDIS_PASSWORD:?required}
+      JWT_SECRET: ${JWT_SECRET:?required}
+      STORE_SMTP_HOST: ${STORE_SMTP_HOST:-}
+      STORE_SMTP_PORT: ${STORE_SMTP_PORT:-465}
+      STORE_SMTP_USER: ${STORE_SMTP_USER:-}
+      STORE_SMTP_PASSWORD: ${STORE_SMTP_PASSWORD:-}
+      STORE_SMTP_FROM: ${STORE_SMTP_FROM:-}
+      TZ: Asia/Shanghai
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+  web:
+    build: ./smartwms-web
+    ports: ["127.0.0.1:8088:80"]
+    depends_on: [api]
+  store:
+    build: ./smartwms-store
+    ports: ["127.0.0.1:8090:80"]
+    depends_on: [api]
+volumes:
+  storage: {}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190"><defs>
+<linearGradient id="white" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.3333333333333333" stop-color="#fcfdfc"/><stop offset="0.6666666666666666" stop-color="#d4d8d7"/><stop offset="1" stop-color="#bdc6c6"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d1d8db"/><stop offset="0.3333333333333333" stop-color="#ffffff"/><stop offset="0.6666666666666666" stop-color="#ffffff"/><stop offset="1" stop-color="#dbe4e5"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#474f59"/><stop offset="0.25" stop-color="#929ba4"/><stop offset="0.5" stop-color="#cececd"/><stop offset="0.75" stop-color="#858e99"/><stop offset="1" stop-color="#434852"/></linearGradient>
+<linearGradient id="shadow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#414953"/><stop offset="0.5" stop-color="#272f38"/><stop offset="1" stop-color="#141a23"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6bcfbd"/><stop offset="0.5" stop-color="#14a890"/><stop offset="1" stop-color="#047469"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6fbff9"/><stop offset="0.5" stop-color="#3281e4"/><stop offset="1" stop-color="#174286"/></linearGradient>
+<filter id="s" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
+<ellipse id="shade" cx="130" cy="152" rx="82" ry="9" opacity=".22" fill="#33404d" filter="url(#s)"/>
+<radialGradient id="mouse" cx="28%" cy="27%" r="85%"><stop stop-color="#777e85"/><stop offset=".55" stop-color="#484f58"/><stop offset="1" stop-color="#212832"/></radialGradient></defs><use href="#shade"/><g transform="translate(2 0) rotate(29 130 98)">
+<path d="M80 98q2-77 49-77t52 78q0 68-50 68T80 98" fill="url(#shadow)"/>
+<path d="M79 93q0-76 50-76t50 76q0 65-51 65T79 93" fill="url(#mouse)" stroke="#3c424a"/>
+<path d="M82 77Q124 95 177 77M129 17l1 65" fill="none" stroke="#20252c" stroke-width="2.5"/>
+<rect x="122" y="33" width="15" height="34" rx="7" fill="#181a20"/>
+<rect x="124" y="36" width="10" height="25" rx="5" fill="url(#metal)"/>
+<path d="M125 39h8" stroke="#303339" stroke-width="1.4"/><path d="M125 42h8" stroke="#303339" stroke-width="1.4"/><path d="M125 45h8" stroke="#303339" stroke-width="1.4"/><path d="M125 48h8" stroke="#303339" stroke-width="1.4"/><path d="M125 51h8" stroke="#303339" stroke-width="1.4"/><path d="M125 54h8" stroke="#303339" stroke-width="1.4"/><path d="M125 57h8" stroke="#303339" stroke-width="1.4"/>
+<path d="M125 124q5 5 10 0" stroke="#91999e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M88 68Q92 29 115 27" stroke="#fff" opacity=".17" fill="none" stroke-width="3" stroke-linecap="round"/></g></svg>

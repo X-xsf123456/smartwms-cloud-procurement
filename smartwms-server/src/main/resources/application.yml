@@ -1,0 +1,28 @@
+server:
+  address: ${BIND:127.0.0.1}
+  port: 8180
+spring:
+  profiles:
+    default: dev
+  datasource:
+    url: jdbc:mysql://${DB_HOST:127.0.0.1}:${DB_PORT:3308}/${DB_NAME:smartwms}?connectionTimeZone=%2B08:00&forceConnectionTimeZoneToSession=true&allowPublicKeyRetrieval=true
+    username: ${DB_USER:smartwms}
+    password: ${DB_PASSWORD}
+  data:
+    redis:
+      host: ${REDIS_HOST:127.0.0.1}
+      port: ${REDIS_PORT:6388}
+      password: ${REDIS_PASSWORD:}
+      timeout: 2s
+  jackson:
+    time-zone: Asia/Shanghai
+    deserialization:
+      fail-on-unknown-properties: true
+wms:
+  secret: ${JWT_SECRET}
+  otp-preview: ${STORE_OTP_PREVIEW:false}
+  hold-hours: ${STORE_HOLD_HOURS:24}
+  prefix: "${DB_NAME:smartwms}:"
+mybatis-plus:
+  configuration:
+    local-cache-scope: statement

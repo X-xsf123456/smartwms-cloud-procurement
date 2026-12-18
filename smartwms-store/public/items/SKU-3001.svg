@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190"><defs>
+<linearGradient id="white" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.3333333333333333" stop-color="#fcfdfc"/><stop offset="0.6666666666666666" stop-color="#d4d8d7"/><stop offset="1" stop-color="#bdc6c6"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d1d8db"/><stop offset="0.3333333333333333" stop-color="#ffffff"/><stop offset="0.6666666666666666" stop-color="#ffffff"/><stop offset="1" stop-color="#dbe4e5"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#474f59"/><stop offset="0.25" stop-color="#929ba4"/><stop offset="0.5" stop-color="#cececd"/><stop offset="0.75" stop-color="#858e99"/><stop offset="1" stop-color="#434852"/></linearGradient>
+<linearGradient id="shadow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#414953"/><stop offset="0.5" stop-color="#272f38"/><stop offset="1" stop-color="#141a23"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6bcfbd"/><stop offset="0.5" stop-color="#14a890"/><stop offset="1" stop-color="#047469"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6fbff9"/><stop offset="0.5" stop-color="#3281e4"/><stop offset="1" stop-color="#174286"/></linearGradient>
+<filter id="s" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
+<ellipse id="shade" cx="130" cy="152" rx="82" ry="9" opacity=".22" fill="#33404d" filter="url(#s)"/>
+<linearGradient id="kraftTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c9"/><stop offset="0.5" stop-color="#ffd698"/><stop offset="1" stop-color="#f6ba75"/></linearGradient><linearGradient id="kraft" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd79c"/><stop offset="0.5" stop-color="#f5b468"/><stop offset="1" stop-color="#eaa054"/></linearGradient><linearGradient id="dark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eda95f"/><stop offset="1" stop-color="#c47b38"/></linearGradient><g id="parcel">
+ <path d="M0 31 60 0 129 31 69 65Z" fill="url(#kraftTop)"/>
+ <path d="M0 31 69 65V137L0 101" fill="url(#kraft)"/>
+ <path d="M69 65 129 31V102L69 137" fill="url(#dark)"/>
+ <path d="M24 19 85 46 101 47 39 12Z" fill="#fff3c7" opacity=".4"/>
+ <path d="M23 42 85 11 102 19 40 51V72L23 64" fill="#037f73"/>
+ <path d="M23 42 85 11 102 19 40 51" fill="#19bda4"/>
+ <path d="M77 73 102 59V79L77 93" fill="#fffdf1"/>
+ <path d="M81 76 98 66m-17 15 12-7" fill="none" stroke="#745333" stroke-width="2"/>
+ <path d="M8 82 19 87M10 78l3-5 3 8m-3-6v9M48 111l14 7" fill="none" stroke="#9d6135" stroke-width="2"/>
+</g></defs><use href="#shade"/><use href="#parcel" transform="translate(57 14) scale(1.1)"/></svg>

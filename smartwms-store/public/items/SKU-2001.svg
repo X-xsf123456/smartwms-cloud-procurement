@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190"><defs>
+<linearGradient id="white" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.3333333333333333" stop-color="#fcfdfc"/><stop offset="0.6666666666666666" stop-color="#d4d8d7"/><stop offset="1" stop-color="#bdc6c6"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d1d8db"/><stop offset="0.3333333333333333" stop-color="#ffffff"/><stop offset="0.6666666666666666" stop-color="#ffffff"/><stop offset="1" stop-color="#dbe4e5"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#474f59"/><stop offset="0.25" stop-color="#929ba4"/><stop offset="0.5" stop-color="#cececd"/><stop offset="0.75" stop-color="#858e99"/><stop offset="1" stop-color="#434852"/></linearGradient>
+<linearGradient id="shadow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#414953"/><stop offset="0.5" stop-color="#272f38"/><stop offset="1" stop-color="#141a23"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6bcfbd"/><stop offset="0.5" stop-color="#14a890"/><stop offset="1" stop-color="#047469"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6fbff9"/><stop offset="0.5" stop-color="#3281e4"/><stop offset="1" stop-color="#174286"/></linearGradient>
+<filter id="s" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
+<ellipse id="shade" cx="130" cy="152" rx="82" ry="9" opacity=".22" fill="#33404d" filter="url(#s)"/>
+</defs><use href="#shade"/><g transform="translate(21 3)">
+<path d="M10 101 129 33l72 41v29l-120 66-71-39Z" fill="url(#blue)"/>
+<path d="M10 101 81 139v30L10 130" fill="#1752aa"/><path d="M81 139l120-65v29L81 169" fill="url(#paper)"/>
+<path d="M10 101 129 33l72 41L81 139Z" fill="#dfe7ec"/>
+<path d="M10 86 129 19l72 40v22l-120 66-71-39Z" fill="url(#blue)"/>
+<path d="M81 124l120-65v22L81 147" fill="url(#paper)"/>
+<path d="M10 86 129 19l72 40L81 124Z" fill="url(#paper)"/>
+<path d="M10 86 129 19l30 17L40 102Z" fill="url(#blue)"/>
+<path d="M37 100 156 34l6 3-119 66Z" fill="#32baae"/>
+<path d="M80 124 112 107v22l-32 18M81 146l31-17v22l-31 18" fill="#3480cb"/>
+<g transform="matrix(1 -.55 .96 .51 82 88)" font-family="Arial,sans-serif" fill="#1b559a"><text font-weight="bold" font-size="32">A4</text><path d="M49-15h25m-25 6h19" stroke="#5f95b3" stroke-width="3"/></g>
+</g></svg>
